@@ -1,0 +1,9 @@
+[package]
+name = "solana_pd_program"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+solana-program = "1.14.14"
+borsh = "0.9.3"
+spl-token = { version = "3.5.0", features = ["no-entrypoint"] }
